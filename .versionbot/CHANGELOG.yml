@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.6.3
+      hash: da5f4fcd95cde18d844600ab38570ac4d1260dde
+      body: |
+        Update lint-staged from 17.6.2 to 17.6.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.0.11
+  title: ""
+  date: 2026-12-05T01:23:37.121Z
+- commits:
     - subject: Update dependency mockttp to v4.7.0
       hash: 5114c754ef07ad36418967bd030991c91235c6db
       body: |
