@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency mockttp to v4.7.0
+      hash: 5114c754ef07ad36418967bd030991c91235c6db
+      body: |
+        Update mockttp from 4.6.5 to 4.7.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.0.10
+  title: ""
+  date: 2026-12-05T00:10:53.933Z
+- commits:
     - subject: Update dependency lint-staged to v17.6.2
       hash: b2ed1a88aaff71c39256b8795b0be2d61a73884c
       body: |
