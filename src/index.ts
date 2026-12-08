@@ -192,7 +192,7 @@ export class PineTest<
 		url: string;
 		body: AnyObject;
 		user?: UserParam;
-	}) {
+	}): Test {
 		const { app } = this.backendParams;
 		const supertestClient = supertest(app, user);
 
