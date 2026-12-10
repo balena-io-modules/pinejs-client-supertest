@@ -1,4 +1,22 @@
 - commits:
+    - subject: Fix the emitted return type of `_request`
+      hash: f74bc84146e7042ce29da4eb7a7e377834347336
+      body: |
+        The inferred return type was emitted as
+        `import("supertest").SuperTestStatic.Test`, but `SuperTestStatic` is an
+        interface rather than a namespace in `@types/supertest` 7, so consumers
+        checking declaration files get TS2694, and with `skipLibCheck` the
+        return type silently resolves to `any`. Annotating it as `Test` emits a
+        plain import of supertest's `Test` type instead.
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: Pagan Gazzard
+      nested: []
+  version: 4.0.12
+  title: ""
+  date: 2026-12-10T00:44:56.578Z
+- commits:
     - subject: Update dependency lint-staged to v17.6.3
       hash: da5f4fcd95cde18d844600ab38570ac4d1260dde
       body: |

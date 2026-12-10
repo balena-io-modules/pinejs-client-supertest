@@ -1,6 +1,6 @@
 {
   "name": "pinejs-client-supertest",
-  "version": "4.0.11",
+  "version": "4.0.12",
   "description": "This module provides the nodejs interface for the pinejs API using supertest.",
   "type": "module",
   "main": "build/index.js",
@@ -58,6 +58,6 @@
     "supertest": "^7.2.2"
   },
   "versionist": {
-    "publishedAt": "2026-12-05T01:23:37.251Z"
+    "publishedAt": "2026-12-10T00:44:56.764Z"
   }
 }
