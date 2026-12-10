@@ -1,5 +1,6 @@
 // Compile-time only assertions, checked by `tsc -p tsconfig.test.json` and never executed.
 /* eslint-disable @typescript-eslint/no-unused-vars -- values are only assigned so that their types can be asserted */
+import type { Test } from 'supertest';
 import type { PineTest } from '../build/index.js';
 
 type Equals<X, Y> =
@@ -83,4 +84,15 @@ export async function untypedModel(pine: PineTest) {
 		resource: 'device',
 	});
 	expectType<Equals<typeof explicit, Array<{ id: number }>>>();
+}
+
+export function requestReturnType(pine: PineTest) {
+	const result = pine._request({ method: 'get', url: 'device', body: {} });
+	expectType<Equals<typeof result, Test>>();
+	// An unresolvable reference in the emitted declaration is an error type
+	// under `skipLibCheck`, which passes type-level checks like `Equals`,
+	// but unlike `Test` it is also assignable to `number`
+	// @ts-expect-error `Test` is not a number
+	const notNumber: number = result;
+	return notNumber;
 }
