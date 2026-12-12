@@ -46,7 +46,7 @@
     "@types/chai": "5.2.3",
     "chai": "6.3.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "mockttp": "4.7.0",
     "typescript": "6.0.3"
   },
