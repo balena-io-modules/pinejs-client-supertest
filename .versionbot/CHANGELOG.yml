@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.7.0
+      hash: 4a3a2b3ecf38785173fa6994cbc44375add51bbc
+      body: |
+        Update lint-staged from 17.6.3 to 17.7.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 4.0.13
+  title: ""
+  date: 2026-12-12T00:11:35.259Z
+- commits:
     - subject: Fix the emitted return type of `_request`
       hash: f74bc84146e7042ce29da4eb7a7e377834347336
       body: |
